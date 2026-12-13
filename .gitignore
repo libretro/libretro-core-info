@@ -1,3 +1,4 @@
 libretro-super
 *.so
 *.dll
+*.cache
